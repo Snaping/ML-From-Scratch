@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from mlfromscratch.utils import train_test_split, accuracy_score
 from mlfromscratch.deep_learning.loss_functions import CrossEntropy
 from mlfromscratch.utils import Plot
-from mlfromscratch.supervised_learning import GradientBoostingClassifier
+from mlfromscratch.supervised import GradientBoostingClassifier
 
 def main():
 
@@ -26,6 +26,7 @@ def main():
     accuracy = accuracy_score(y_test, y_pred)
 
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
 
     Plot().plot_in_2d(X_test, y_pred, 

@@ -6,7 +6,7 @@ import random
 from sklearn import datasets
 import numpy as np
 
-from mlfromscratch.unsupervised_learning import GaussianMixtureModel
+from mlfromscratch.unsupervised import GaussianMixtureModel
 from mlfromscratch.utils import Plot
 
 

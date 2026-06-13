@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c:*)",
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(/tmp/write_plan.py:*)",
+      "Bash(/tmp/write_plan4.py:*)",
+      "Bash(/tmp/write_plan5.py:*)",
+      "Bash(/tmp/write_plan6.py:*)",
+      "Bash(/tmp/write_plan7.py:*)",
+      "Bash(/tmp/write_plan8.py:*)",
+      "Bash(/tmp/write_plan10.py:*)",
+      "Bash(pip install:*)",
+      "Bash(PYTHONPATH=. python mlfromscratch/profiling_report.py)",
+      "Bash(ls mlfromscratch/examples/*.py)",
+      "Bash(find mlfromscratch/base mlfromscratch/supervised mlfromscratch/unsupervised mlfromscratch/metaheuristic mlfromscratch/utils/weights.py mlfromscratch/utils/validation.py mlfromscratch/utils/metrics.py mlfromscratch/utils/optimization.py mlfromscratch/profiling_report.py tests -name *.py)"
+    ]
+  }
+}

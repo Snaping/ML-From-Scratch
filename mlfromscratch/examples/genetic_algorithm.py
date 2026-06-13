@@ -1,5 +1,5 @@
 
-from mlfromscratch.unsupervised_learning import GeneticAlgorithm
+from mlfromscratch.metaheuristic import GeneticAlgorithm
 
 def main():
     target_string = "Genetic Algorithm"

@@ -8,7 +8,7 @@ from mlfromscratch.utils import train_test_split, standardize, to_categorical
 from mlfromscratch.utils import mean_squared_error, accuracy_score, Plot
 from mlfromscratch.utils.loss_functions import SquareLoss
 from mlfromscratch.utils.misc import bar_widgets
-from mlfromscratch.supervised_learning import GradientBoostingRegressor
+from mlfromscratch.supervised import GradientBoostingRegressor
 
 
 def main():
@@ -38,6 +38,7 @@ def main():
     mse = mean_squared_error(y_test, y_pred)
 
     print ("Mean Squared Error:", mse)
+    print ("Score:", model.score(X_test, y_test))
 
     # Plot the results
     m1 = plt.scatter(366 * X_train[:, 1], y_train, color=cmap(0.9), s=10)

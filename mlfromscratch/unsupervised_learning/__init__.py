@@ -1,9 +1,16 @@
-from .principal_component_analysis import PCA
-from .apriori import Apriori
-from .dbscan import DBSCAN
-from .fp_growth import FPGrowth
-from .gaussian_mixture_model import GaussianMixtureModel
-from .genetic_algorithm import GeneticAlgorithm
-from .k_means import KMeans
-from .partitioning_around_medoids import PAM
-from .restricted_boltzmann_machine import RBM
+"""DEPRECATED: Use mlfromscratch.unsupervised instead."""
+import warnings as _warnings
+
+_warnings.warn(
+    "mlfromscratch.unsupervised_learning is deprecated. "
+    "Use mlfromscratch.unsupervised instead.",
+    DeprecationWarning,
+    stacklevel=2,
+)
+
+from mlfromscratch.unsupervised import *  # noqa: F401,F403
+from mlfromscratch.unsupervised import __all__ as _unsupervised_all  # noqa: F401
+from mlfromscratch.metaheuristic import *  # noqa: F401,F403
+from mlfromscratch.metaheuristic import __all__ as _meta_all  # noqa: F401
+
+__all__ = list(_unsupervised_all) + list(_meta_all)

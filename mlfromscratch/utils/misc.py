@@ -19,16 +19,15 @@ class Plot():
         self.cmap = plt.get_cmap('viridis')
 
     def _transform(self, X, dim):
-        covariance = calculate_covariance_matrix(X)
-        eigenvalues, eigenvectors = np.linalg.eig(covariance)
-        # Sort eigenvalues and eigenvector by largest eigenvalues
-        idx = eigenvalues.argsort()[::-1]
-        eigenvalues = eigenvalues[idx][:dim]
-        eigenvectors = np.atleast_1d(eigenvectors[:, idx])[:, :dim]
-        # Project the data onto principal components
-        X_transformed = X.dot(eigenvectors)
+        """Project X onto the first *dim* principal components.
 
-        return X_transformed
+        Delegates to :class:`~mlfromscratch.unsupervised.dimensionality.PCA`
+        instead of duplicating the eigenvalue decomposition.
+        """
+        from mlfromscratch.unsupervised.dimensionality.principal_component_analysis import PCA
+        pca = PCA(n_components=dim)
+        pca.fit(X)
+        return pca.transform(X)
 
 
     def plot_regression(self, lines, title, axis_labels=None, mse=None, scatter=None, legend={"type": "lines", "loc": "lower right"}):

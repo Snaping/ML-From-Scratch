@@ -1,17 +1,16 @@
-from .adaboost import Adaboost
-from .bayesian_regression import BayesianRegression
-from .decision_tree import RegressionTree, ClassificationTree, XGBoostRegressionTree
-from .gradient_boosting import GradientBoostingClassifier, GradientBoostingRegressor
-from .k_nearest_neighbors import KNN
-from .linear_discriminant_analysis import LDA
-from .regression import LinearRegression, PolynomialRegression, LassoRegression
-from .regression import RidgeRegression, PolynomialRidgeRegression, ElasticNet
-from .logistic_regression import LogisticRegression
-from .multi_class_lda import MultiClassLDA
-from .naive_bayes import NaiveBayes
-from .perceptron import Perceptron
-from .random_forest import RandomForest
-from .support_vector_machine import SupportVectorMachine
-from .xgboost import XGBoost
-from .neuroevolution import Neuroevolution
-from .particle_swarm_optimization import ParticleSwarmOptimizedNN
+"""DEPRECATED: Use mlfromscratch.supervised instead."""
+import warnings as _warnings
+
+_warnings.warn(
+    "mlfromscratch.supervised_learning is deprecated. "
+    "Use mlfromscratch.supervised instead.",
+    DeprecationWarning,
+    stacklevel=2,
+)
+
+from mlfromscratch.supervised import *  # noqa: F401,F403
+from mlfromscratch.supervised import __all__ as _supervised_all  # noqa: F401
+from mlfromscratch.metaheuristic import *  # noqa: F401,F403
+from mlfromscratch.metaheuristic import __all__ as _meta_all  # noqa: F401
+
+__all__ = list(_supervised_all) + list(_meta_all)

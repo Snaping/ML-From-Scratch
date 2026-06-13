@@ -5,7 +5,7 @@ from sklearn import datasets
 from sklearn.datasets import fetch_mldata
 import matplotlib.pyplot as plt
 
-from mlfromscratch.unsupervised_learning import RBM
+from mlfromscratch.unsupervised import RBM
 
 logging.basicConfig(level=logging.DEBUG)
 

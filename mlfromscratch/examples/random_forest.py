@@ -2,7 +2,7 @@ from __future__ import division, print_function
 import numpy as np
 from sklearn import datasets
 from mlfromscratch.utils import train_test_split, accuracy_score, Plot
-from mlfromscratch.supervised_learning import RandomForest
+from mlfromscratch.supervised import RandomForest
 
 def main():
     data = datasets.load_digits()
@@ -18,6 +18,7 @@ def main():
     accuracy = accuracy_score(y_test, y_pred)
 
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     Plot().plot_in_2d(X_test, y_pred, title="Random Forest", accuracy=accuracy, legend_labels=data.target_names)
 

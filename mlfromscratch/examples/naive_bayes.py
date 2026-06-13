@@ -2,7 +2,7 @@ from __future__ import division, print_function
 from sklearn import datasets
 import numpy as np
 from mlfromscratch.utils import train_test_split, normalize, accuracy_score, Plot
-from mlfromscratch.supervised_learning import NaiveBayes
+from mlfromscratch.supervised import NaiveBayes
 
 def main():
     data = datasets.load_digits()
@@ -18,6 +18,7 @@ def main():
     accuracy = accuracy_score(y_test, y_pred)
 
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     # Reduce dimension to two using PCA and plot the results
     Plot().plot_in_2d(X_test, y_pred, title="Naive Bayes", accuracy=accuracy, legend_labels=data.target_names)

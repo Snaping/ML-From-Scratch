@@ -7,7 +7,7 @@ from mlfromscratch.utils import train_test_split, normalize, to_categorical, acc
 from mlfromscratch.deep_learning.activation_functions import Sigmoid
 from mlfromscratch.deep_learning.loss_functions import CrossEntropy 
 from mlfromscratch.utils import Plot
-from mlfromscratch.supervised_learning import Perceptron
+from mlfromscratch.supervised import Perceptron
 
 
 def main():
@@ -33,6 +33,7 @@ def main():
     accuracy = accuracy_score(y_test, y_pred)
 
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     # Reduce dimension to two using PCA and plot the results
     Plot().plot_in_2d(X_test, y_pred, title="Perceptron", accuracy=accuracy, legend_labels=np.unique(y))

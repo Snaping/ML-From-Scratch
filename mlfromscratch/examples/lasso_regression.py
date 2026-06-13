@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 # Import helper functions
-from mlfromscratch.supervised_learning import LassoRegression
+from mlfromscratch.supervised import LassoRegression
 from mlfromscratch.utils import k_fold_cross_validation_sets, normalize, mean_squared_error
 from mlfromscratch.utils import train_test_split, polynomial_features, Plot
 
@@ -41,6 +41,7 @@ def main():
     y_pred = model.predict(X_test)
     mse = mean_squared_error(y_test, y_pred)
     print ("Mean squared error: %s (given by reg. factor: %s)" % (mse, 0.05))
+    print ("Score:", model.score(X_test, y_test))
 
     y_pred_line = model.predict(X)
 

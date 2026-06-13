@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 from mlfromscratch.utils import make_diagonal, normalize, train_test_split, accuracy_score
 from mlfromscratch.deep_learning.activation_functions import Sigmoid
 from mlfromscratch.utils import Plot
-from mlfromscratch.supervised_learning import LogisticRegression
+from mlfromscratch.supervised import LogisticRegression
 
 def main():
     # Load dataset
@@ -25,6 +25,7 @@ def main():
 
     accuracy = accuracy_score(y_test, y_pred)
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     # Reduce dimension to two using PCA and plot the results
     Plot().plot_in_2d(X_test, y_pred, title="Logistic Regression", accuracy=accuracy)

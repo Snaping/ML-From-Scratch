@@ -1,6 +1,6 @@
 
 import numpy as np
-from mlfromscratch.unsupervised_learning import FPGrowth
+from mlfromscratch.unsupervised import FPGrowth
 
 def main():
     # Demo transaction set

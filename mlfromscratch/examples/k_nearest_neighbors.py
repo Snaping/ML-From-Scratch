@@ -5,7 +5,7 @@ from sklearn import datasets
 
 from mlfromscratch.utils import train_test_split, normalize, accuracy_score
 from mlfromscratch.utils import euclidean_distance, Plot
-from mlfromscratch.supervised_learning import KNN
+from mlfromscratch.supervised import KNN
 
 def main():
     data = datasets.load_iris()
@@ -14,11 +14,13 @@ def main():
     X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.33)
 
     clf = KNN(k=5)
-    y_pred = clf.predict(X_test, X_train, y_train)
-    
+    clf.fit(X_train, y_train)
+    y_pred = clf.predict(X_test)
+
     accuracy = accuracy_score(y_test, y_pred)
 
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     # Reduce dimensions to 2d using pca and plot the results
     Plot().plot_in_2d(X_test, y_pred, title="K Nearest Neighbors", accuracy=accuracy, legend_labels=data.target_names)

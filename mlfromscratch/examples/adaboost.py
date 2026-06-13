@@ -3,7 +3,7 @@ import numpy as np
 from sklearn import datasets
 
 # Import helper functions
-from mlfromscratch.supervised_learning import Adaboost
+from mlfromscratch.supervised import Adaboost
 from mlfromscratch.utils.data_manipulation import train_test_split
 from mlfromscratch.utils.data_operation import accuracy_score
 from mlfromscratch.utils import Plot
@@ -31,6 +31,7 @@ def main():
 
     accuracy = accuracy_score(y_test, y_pred)
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     # Reduce dimensions to 2d using pca and plot the results
     Plot().plot_in_2d(X_test, y_pred, title="Adaboost", accuracy=accuracy)

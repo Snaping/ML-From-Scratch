@@ -3,7 +3,7 @@ import matplotlib.pyplot as plt
 import matplotlib.cm as cmx
 import matplotlib.colors as colors
 import numpy as np
-from mlfromscratch.unsupervised_learning import PCA
+from mlfromscratch.unsupervised import PCA
 
 def main():
 
@@ -16,7 +16,7 @@ def main():
     y = data.target
 
     # Project the data onto the 2 primary principal components
-    X_trans = PCA().transform(X, 2)
+    X_trans = PCA(n_components=2).fit_transform(X)
 
     x1 = X_trans[:, 0]
     x2 = X_trans[:, 1]

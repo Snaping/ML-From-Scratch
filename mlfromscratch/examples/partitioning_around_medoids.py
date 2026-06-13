@@ -3,7 +3,7 @@ import numpy as np
 
 # Import helper functions
 from mlfromscratch.utils import Plot
-from mlfromscratch.unsupervised_learning import PAM
+from mlfromscratch.unsupervised import PAM
 
 def main():
     # Load the dataset

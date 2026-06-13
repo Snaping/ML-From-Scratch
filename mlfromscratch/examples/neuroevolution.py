@@ -4,7 +4,7 @@ from sklearn import datasets
 import matplotlib.pyplot as plt
 import numpy as np
 
-from mlfromscratch.supervised_learning import Neuroevolution
+from mlfromscratch.metaheuristic import Neuroevolution
 from mlfromscratch.utils import train_test_split, to_categorical, normalize, Plot
 from mlfromscratch.deep_learning import NeuralNetwork
 from mlfromscratch.deep_learning.layers import Activation, Dense

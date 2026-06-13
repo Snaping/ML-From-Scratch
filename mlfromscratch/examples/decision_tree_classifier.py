@@ -8,7 +8,7 @@ import os
 # Import helper functions
 from mlfromscratch.utils import train_test_split, standardize, accuracy_score
 from mlfromscratch.utils import mean_squared_error, calculate_variance, Plot
-from mlfromscratch.supervised_learning import ClassificationTree
+from mlfromscratch.supervised import ClassificationTree
 
 def main():
 
@@ -27,6 +27,7 @@ def main():
     accuracy = accuracy_score(y_test, y_pred)
 
     print ("Accuracy:", accuracy)
+    print ("Score:", clf.score(X_test, y_test))
 
     Plot().plot_in_2d(X_test, y_pred, 
         title="Decision Tree", 

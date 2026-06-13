@@ -5,7 +5,7 @@ from sklearn.datasets import make_regression
 
 from mlfromscratch.utils import train_test_split, polynomial_features
 from mlfromscratch.utils import mean_squared_error, Plot
-from mlfromscratch.supervised_learning import LinearRegression
+from mlfromscratch.supervised import LinearRegression
 
 def main():
 
@@ -31,6 +31,7 @@ def main():
     y_pred = model.predict(X_test)
     mse = mean_squared_error(y_test, y_pred)
     print ("Mean squared error: %s" % (mse))
+    print ("Score:", model.score(X_test, y_test))
 
     y_pred_line = model.predict(X)
 

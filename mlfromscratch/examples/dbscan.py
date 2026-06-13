@@ -7,7 +7,7 @@ import numpy as np
 
 # Import helper functions
 from mlfromscratch.utils import Plot
-from mlfromscratch.unsupervised_learning import DBSCAN
+from mlfromscratch.unsupervised import DBSCAN
 
 def main():
     # Load the dataset

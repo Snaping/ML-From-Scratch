@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 # Import helper functions
 from mlfromscratch.utils.data_operation import mean_squared_error
 from mlfromscratch.utils.data_manipulation import train_test_split, polynomial_features
-from mlfromscratch.supervised_learning import BayesianRegression
+from mlfromscratch.supervised import BayesianRegression
 
 def main():
 
@@ -48,6 +48,7 @@ def main():
     y_pred = clf.predict(X_test)
 
     mse = mean_squared_error(y_test, y_pred)
+    print ("Score:", clf.score(X_test, y_test))
 
     # Get prediction line
     y_pred_, y_lower_, y_upper_ = clf.predict(X=X, eti=True)
