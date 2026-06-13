@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find . -name *.pyc -path */supervised/* -o -name *.pyc -path */base/* -o -name *.pyc -path */utils/*)",
+      "Bash(python -:*)",
+      "Bash(/d/setup/python3144/python.exe -c \":*)",
+      "Bash(/d/setup/python3144/python.exe -m pytest -q)",
+      "Bash(/d/setup/python3144/python.exe -m pytest tests/test_supervised/test_regression.py \"tests/test_base/test_estimator.py::test_regressor_mixin_score_is_r2\" -q)",
+      "Bash(out=/tmp/tmp.CLRF8Sc61T)",
+      "Bash(for m:*)",
+      "Bash(do echo:*)",
+      "Read(//d/WorkSpace/Agent/MultiSoloSpace/612/ML-From-Scratch/**)",
+      "Bash(done)"
+    ]
+  }
+}
